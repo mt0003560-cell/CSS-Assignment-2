@@ -1,0 +1,28 @@
+* {
+    color: gray;
+    background: lightgray;
+}
+h1{
+    color: darkblue;
+    background-color: lightcyan;
+}
+#main-title{
+    color: darkred;
+    background-color: mistyrose;
+}
+.nav-link{
+    color: forestgreen;
+    background-color: lightyellow;
+}
+.color-box  p {
+    color: saddlebrown;
+    background-color: lemonchiffon;
+}
+.color-box > p {
+    color: rgb(218, 165, 32);
+    background-color: ivory;
+}
+p+intro-paragraph {
+    color: teal;
+    background-color: lightcyan;
+}
